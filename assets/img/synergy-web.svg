@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" fill="none">
+  <g fill="none" stroke="#c8a24a">
+    <circle cx="450" cy="350" r="286" stroke-width="1" opacity="0.11" stroke-dasharray="3 10"/>
+    <circle cx="450" cy="350" r="228" stroke-width="1" opacity="0.07"/>
+  </g>
+  <g fill="none" stroke="#d8b661" stroke-width="1.6" opacity="0.62">
+    <path d="M450 350 L220 180"/>
+    <path d="M450 350 L680 170"/>
+    <path d="M450 350 L740 470"/>
+    <path d="M450 350 L450 610"/>
+    <path d="M450 350 L160 470"/>
+  </g>
+  <g fill="none" stroke="#c8a24a" stroke-width="1" opacity="0.22">
+    <path d="M220 180 Q450 82 680 170"/>
+    <path d="M680 170 Q742 316 740 470"/>
+    <path d="M740 470 Q596 580 450 610"/>
+    <path d="M450 610 Q288 580 160 470"/>
+    <path d="M160 470 Q156 300 220 180"/>
+  </g>
+  <g fill="#e9d49b" opacity="0.75">
+    <circle cx="335" cy="265" r="3"/>
+    <circle cx="565" cy="260" r="3"/>
+    <circle cx="595" cy="410" r="3"/>
+    <circle cx="450" cy="480" r="3"/>
+    <circle cx="305" cy="410" r="3"/>
+  </g>
+  <g>
+    <circle cx="450" cy="350" r="64" fill="#08152b" stroke="#c8a24a" stroke-width="2"/>
+    <circle cx="450" cy="350" r="48" fill="none" stroke="#d8b661" stroke-width="1" opacity="0.55"/>
+    <path d="M450 324 L473 337 L473 363 L450 376 L427 363 L427 337 Z" fill="#d8b661" opacity="0.88"/>
+    <circle cx="450" cy="350" r="7" fill="#050b18" opacity="0.75"/>
+  </g>
+  <g fill="#08152b" stroke="#c8a24a" stroke-width="1.6">
+    <circle cx="220" cy="180" r="28"/>
+    <circle cx="680" cy="170" r="28"/>
+    <circle cx="740" cy="470" r="28"/>
+    <circle cx="450" cy="610" r="28"/>
+    <circle cx="160" cy="470" r="28"/>
+  </g>
+  <g fill="none" stroke="#d8b661" stroke-width="1" opacity="0.35">
+    <circle cx="220" cy="180" r="40"/>
+    <circle cx="680" cy="170" r="40"/>
+    <circle cx="740" cy="470" r="40"/>
+    <circle cx="450" cy="610" r="40"/>
+    <circle cx="160" cy="470" r="40"/>
+  </g>
+  <g fill="none" stroke="#e9d49b" stroke-width="1.5" stroke-linecap="round" opacity="0.8">
+    <path d="M208 190 L220 170 L232 190"/>
+    <path d="M680 192 L680 166 M680 176 Q668 168 668 158 M680 180 Q692 172 692 162"/>
+    <path d="M726 486 L726 460 L733 460 L733 486 M737 486 L737 452 L745 452 L745 486 M748 486 L748 466 L754 466 L754 486"/>
+    <path d="M436 622 L436 604 A14 14 0 0 1 464 604 L464 622"/>
+    <path d="M146 470 L146 462 M155 470 L155 456 M164 470 L164 459 M173 470 L173 464"/>
+  </g>
+</svg>
